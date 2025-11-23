@@ -41,6 +41,7 @@ migrate_working_dir/
 local.properties
 *.keystore
 *.jks
+*.hprof
 
 # Symbolication related
 app.*.symbols
